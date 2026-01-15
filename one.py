@@ -1,1 +1,1 @@
-print("first git repository")
+print("this is my first git repository")
